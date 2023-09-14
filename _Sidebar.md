@@ -1,5 +1,13 @@
+[Home](https://github.com/HugoEC1/goofy_cave_game/wiki)
+
 <details open>
-<summary></summary>
+<summary>Enemies</summary>
+[Swarmer](https://github.com/HugoEC1/goofy_cave_game/wiki/Enemies)
 <br>
-Kill yourself
+</details>
+
+<details open>
+<summary>Biomes</summary>
+
+<br>
 </details>
