@@ -14,7 +14,11 @@
 </details>
 
 <details open>
-<summary>Biomes</summary>
+<summary>
+
+[Biomes](https://github.com/HugoEC1/goofy_cave_game/wiki/Biomes)
+
+</summary>
 
 <br>
 </details>
