@@ -8,7 +8,7 @@
 </summary>
 
 
-    [Swarmer](https://github.com/HugoEC1/goofy_cave_game/wiki/Swarmer)
+* [Swarmer](https://github.com/HugoEC1/goofy_cave_game/wiki/Swarmer)
 
 
 </details>
