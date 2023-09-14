@@ -1,6 +1,6 @@
+Health: **20**  
+Speed: **3**  
+Damage: **15**  
 ***
-Health: 20 \n
-Speed: 3 \n
-Damage: 15 \n
-
-The swarmer swarms fr
+The swarmer sw
+arms fr
