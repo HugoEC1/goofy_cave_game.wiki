@@ -1,1 +1,1 @@
-![Screenshot 2023-09-14 10 28 58 AM](https://github.com/HugoEC1/goofy_cave_game/assets/90981165/1e5c4d53-4b84-470f-a326-9a2d4fbdd9db)
+![Gaming](https://github.com/HugoEC1/goofy_cave_game/assets/90981165/2727f3a4-8282-4ff6-92b4-ba7c683e6f3b)
