@@ -2,8 +2,8 @@
 
 <details open>
 <summary>Enemies</summary>
-[Swarmer](https://github.com/HugoEC1/goofy_cave_game/wiki/Enemies)
 <br>
+[Swarmer](https://github.com/HugoEC1/goofy_cave_game/wiki/Enemies)
 </details>
 
 <details open>
