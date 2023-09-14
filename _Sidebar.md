@@ -1,5 +1,5 @@
 <details open>
-<summary>Want to ruin the surprise?</summary>
+<summary></summary>
 <br>
-Well, you asked for it!
+Kill yourself
 </details>
