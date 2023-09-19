@@ -1,5 +1,5 @@
-Health: **20**  
-Speed: **3**  
-Damage: **15**  
+Health: **10**  
+Speed: **10**  
+Damage: **5**  
 ***
 The swarmer swarms fr
