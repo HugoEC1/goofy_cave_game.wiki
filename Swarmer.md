@@ -1,6 +1,6 @@
-Health: **10**\n 
-Speed: **10**\n
-Damage: **5**\n
-Rarity: **Common**\n
+Health: **10**  
+Speed: **10**  
+Damage: **5**  
+Rarity: **Common**  
 ***
 The swarmer swarms fr
